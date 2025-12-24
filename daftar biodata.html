@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - salman</title>
+</head>
+<style>
+    /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #040b13;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+    background: #7aa3e2b0;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffeb3b;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HOME */
+#home {
+    text-align: center;
+    background: linear-gradient(to right, #044952, #201f69);
+    color: white;
+    border-radius: 0 0 30px 30px;
+}
+
+#home h1 {
+    font-size: 2.5rem;
+}
+
+#home h2 {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+#home p {
+    font-size: 1.1rem;
+}
+
+#home img {
+    margin-top: 20px;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+/* ABOUT & EDUCATION */
+#about, #education {
+    background: rgba(217, 216, 219, 0.87);
+    margin-top: 30px;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#about h2,
+#education h2,
+#portfolio h2,
+#contact h2 {
+    margin-bottom: 15px;
+    color: #0d47a1;
+}
+
+/* EDUCATION */
+#education p {
+    margin-bottom: 15px;
+}
+
+/* CONTACT & PORTFOLIO */
+#contact, #portfolio {
+    background: rgb(214, 214, 216);
+    margin-top: 30px;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container {
+    margin-top: 20px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1976d2;
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #2e343a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    #home h2 {
+        font-size: 1.6rem;
+    }
+}
+
+</style>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#education">Education </a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home" class="section">
+        <h1>Hello, It's Me</h1>
+        <h2>salman alfarisyi</h2>
+        <p>Welcome To My Portofolio Website</p>
+        <img src="salman.jpeg" alt="foto prib">
+    </section>
+    
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>Halo! Saya salman alfarisyi, siswa SMK AL MAARIF KALIWADAS. Saya lahir di Brebes pada 15 februari 2009.<br> 
+            Saya memilih bersekolah di smk al maarif karena ingin mendalami<br>
+             dunia teknologi.<br> .</p>
+    </section>
+    
+    <section id="education" class="section">
+        <h2>Education </h2>
+        <p><b>MI DARUL ULUM KALILANGKAP</b><br>
+        MI DARUL ULUM KALILANGKAP Sekolah dasar di KALILANGKAP .<br></p>
+        <p><b>SMP MAARIF NU 01 BUMIAYU</b><br>
+            SMP di bawah naungan LP Ma'arif NU yang mengajarkan Islam Ahlussunnah wal Jama'ah,<br>
+             .</p>
+        <p><b>SMK al maarif kaliwadas</b><br>
+            Sekolah kejuruan berbasis Pengembangan Perangkat Lunak dan Gim dengan Kurikulum Merdeka.</p>
+    </section>
+    
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>No: +62 822-2445-1140</p>
+        <div class="container">
+            <h2>Form Contact</h2>
+            <form method="post" action="index.php">
+                <label for="name">Nama:</label>
+                <input type="text" name="name" id="name" placeholder="Masukkan nama Anda" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Masukkan email Anda" required>
+                
+                <label for="message">Pesan:</label>
+                <textarea id="message" name="message" placeholder="Tulis pesan Anda" rows="4" required></textarea>
+                
+                <button type="submit">KIRIM PESAN</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+/* =========================
+   1. SMOOTH SCROLL
+========================= */
+document.querySelectorAll('nav ul li a').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        target.scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+
+/* =========================
+   2. TYPING EFFECT
+========================= */
+const text = "Welcome To My Portofolio Website";
+let index = 0;
+const speed = 100;
+const typingElement = document.querySelector("#home p");
+
+function typeEffect() {
+    if (index < text.length) {
+        typingElement.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, speed);
+    }
+}
+
+typingElement.innerHTML = "";
+typeEffect();
+
+/* =========================
+   3. FORM VALIDATION
+========================= */
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    if (name === "" || email === "" || message === "") {
+        alert("Harap isi semua field!");
+    } else {
+        alert("Pesan berhasil dikirim!\nTerima kasih 😊");
+        form.reset();
+    }
+});
+</script>
+
+</body>
+</html>
